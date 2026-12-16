@@ -17,8 +17,7 @@
 ---
 
 ### 👨‍💻 About Me
-Computer Science & AI student at Damietta University | Aspiring Data Analyst    
-| Python · SQL · Excel · Power BI
+Computer Science & AI student at Damietta University | Aspiring Data Analyst
 ---
 
 ### 🛠️ Tech Stack & Tools
