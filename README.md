@@ -17,7 +17,7 @@
 ---
 
 ### 👨‍💻 About Me
-I am a Computer Science and Artificial Intelligence student at Damietta University with a strong interest in data analysis and problem-solving. I am continuously developing my skills in Python, SQL, Microsoft Excel, and data visualization while building a solid foundation in statistics and analytical thinking. Through academic projects and continuous learning, I enjoy turning raw data into meaningful insights that support better decision-making. I am eager to gain hands-on experience, collaborate with professionals, and contribute to real-world projects that help me grow as a Data Analyst. I am always open to learning new technologies, expanding my knowledge, and connecting with people who share a passion for data and innovation.
+CS & AI student at Damietta University | Aspiring Data Analyst | Python · SQL · Excel · Power BI | Turning raw data into insights
 ---
 
 ### 🛠️ Tech Stack & Tools
